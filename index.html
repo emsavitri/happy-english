@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Belajar Bahasa Inggris yang menyenangkan dan inklusif untuk anak SD.">
+  <title>Happy English — Belajar Bersama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke materi</a>
+  <header class="site-header">
+    <div class="brand" aria-label="Happy English">
+      <span class="brand-mark" aria-hidden="true">🌈</span>
+      <span><strong>Happy English</strong><small>Belajar bersama, semua bisa!</small></span>
+    </div>
+    <div class="toolbar" aria-label="Pengaturan aksesibilitas">
+      <button class="tool-btn" id="smallerText" type="button" aria-label="Perkecil tulisan">A−</button>
+      <button class="tool-btn" id="largerText" type="button" aria-label="Perbesar tulisan">A+</button>
+      <button class="tool-btn" id="contrastToggle" type="button" aria-pressed="false">Kontras tinggi</button>
+      <button class="tool-btn" id="readPage" type="button">🔊 Bacakan</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">HALO, TEMAN BELAJAR! 👋</p>
+        <h1>Yuk, belajar Bahasa Inggris!</h1>
+        <p class="hero-copy">Belajar sedikit demi sedikit lewat gambar, suara, dan permainan. Kamu hebat!</p>
+        <a class="primary-link" href="#materi">Mulai belajar <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">🧒🏽📚⭐</div>
+    </section>
+
+    <section class="progress-panel" aria-labelledby="progressTitle">
+      <div>
+        <h2 id="progressTitle">Perjalanan belajarku</h2>
+        <p id="progressText" aria-live="polite">Kamu sudah menyelesaikan 0 aktivitas.</p>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="Aktivitas selesai" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="progressBar">
+        <span id="progressFill"></span>
+      </div>
+      <div class="star-count"><span aria-hidden="true">⭐</span> <strong id="starCount">0</strong> bintang</div>
+    </section>
+
+    <section id="materi" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">PILIH KEGIATAN</p><h2>Apa yang ingin kamu pelajari?</h2></div>
+        <p class="hint">Pilih satu kartu. Kamu boleh belajar dengan kecepatanmu sendiri.</p>
+      </div>
+      <div class="lesson-grid">
+        <button class="lesson-card" data-lesson="alphabet"><span class="lesson-icon">🔤</span><strong>Alphabet</strong><span>Huruf A sampai Z</span></button>
+        <button class="lesson-card" data-lesson="vocabulary"><span class="lesson-icon">🐱</span><strong>Vocabulary</strong><span>Nama benda dan hewan</span></button>
+        <button class="lesson-card" data-lesson="numbers"><span class="lesson-icon">🔢</span><strong>Numbers</strong><span>Belajar angka 1–10</span></button>
+        <button class="lesson-card" data-lesson="greetings"><span class="lesson-icon">👋</span><strong>Greetings</strong><span>Salam dan sapaan</span></button>
+        <button class="lesson-card" data-lesson="game"><span class="lesson-icon">🧩</span><strong>Matching Game</strong><span>Cocokkan kata dan gambar</span></button>
+        <button class="lesson-card" data-lesson="quiz"><span class="lesson-icon">🏆</span><strong>Kuis Ceria</strong><span>Uji pengetahuanmu</span></button>
+      </div>
+    </section>
+
+    <section class="learning-area" id="learningArea" aria-labelledby="lessonTitle" hidden>
+      <div class="learning-top">
+        <div><p class="eyebrow">RUANG BELAJAR</p><h2 id="lessonTitle">Materi</h2></div>
+        <button class="secondary-btn" id="closeLesson" type="button">Tutup ✕</button>
+      </div>
+      <div id="lessonContent" class="lesson-content" aria-live="polite"></div>
+    </section>
+
+    <section class="help-note">
+      <span aria-hidden="true">💛</span>
+      <p><strong>Ingat:</strong> Tidak perlu terburu-buru. Kamu boleh meminta bantuan guru atau keluarga. Coba lagi juga merupakan bagian dari belajar!</p>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Happy English · Dibuat untuk belajar bersama.</p><p>Website ini dapat digunakan dengan keyboard dan pembaca layar.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
